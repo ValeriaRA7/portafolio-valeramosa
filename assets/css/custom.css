@@ -39,4 +39,5 @@ pre,code,.highlight{background:#111c14!important;color:#c4e4cd!important;border-
 footer.site-footer{display:none!important}
 .custom-footer{margin-top:3rem;padding:1rem 0 .5rem;color:var(--muted)!important;background:transparent!important;border-top:1px solid var(--border);font-size:.9rem}
 .custom-footer p{color:var(--muted)!important}.custom-footer a,.custom-footer a:visited{color:var(--green)!important}.custom-footer__modified strong{color:var(--green-soft)!important}
-@media(max-width:600px){.gallery{grid-template-columns:1fr;gap:.75rem}.gallery img{height:auto;max-height:300px}.project-card{min-height:0}.main-content video{max-height:320px}}
+.game-frame{display:block;width:100%;height:min(78vh,720px)!important;min-height:540px;border:1px solid var(--border);border-radius:12px;background:#05090d}
+@media(max-width:600px){.game-frame{height:min(75vh,640px)!important;min-height:500px}.gallery{grid-template-columns:1fr;gap:.75rem}.gallery img{height:auto;max-height:300px}.project-card{min-height:0}.main-content video{max-height:320px}}
