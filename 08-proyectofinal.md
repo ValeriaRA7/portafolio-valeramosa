@@ -1,10 +1,14 @@
 ---
 layout: default
-title: Proyecto Final Impresora
+title: Proyecto Final: CNC Plotter
 nav_order: 8
 ---
 
 # Proyecto Final: CNC Plotter
+
+<blockquote>
+**Estado del proyecto: en desarrollo.** Esta página reúne la información técnica y los avances documentados hasta ahora. La evidencia fotográfica y los resultados de las pruebas se agregarán conforme se complete la construcción y puesta a punto de la máquina.
+</blockquote>
 
 ## Introducción
 
@@ -88,8 +92,6 @@ El flujo general consiste en partir de un diseño, preparar sus trayectorias y g
 
 De esta manera, el diseño digital se transforma en instrucciones que la CNC puede interpretar y ejecutar.
 
-## Conclusión
+## Avance actual
 
-Este proyecto nos permitió conocer los diferentes elementos que forman parte de una máquina CNC y entender cómo se relacionan entre sí. Aprendimos que no basta con tener una estructura mecánica, sino que también es necesario integrar correctamente los motores, la electrónica y el software.
-
-También comprendimos el proceso que existe entre crear un diseño digital y convertirlo en movimientos reales mediante G-code. En general, fue una oportunidad para acercarnos a la fabricación digital y entender cómo funciona una máquina automatizada.
+Hasta este punto, la documentación reúne la arquitectura de la máquina, los componentes electrónicos y mecánicos considerados, y el flujo de trabajo previsto para controlarla mediante GRBL, OpenBuilds CONTROL y G-code. El proyecto todavía no está terminado, por lo que la calibración final, las pruebas de movimiento y los resultados de dibujo se documentarán cuando se realicen.
