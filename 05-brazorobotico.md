@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Brazo Robótico
-nav_order: 6
+nav_order: 5
 ---
 # Proyecto: Brazo robot de 3 grados de libertad y pinza
 
