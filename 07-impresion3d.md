@@ -10,7 +10,7 @@ En esta actividad trabajamos con dos modelos diferentes para impresión 3D. El p
 
 ## 1. Camaleón articulado
 
-Para este proyecto utilizamos un modelo de camaleón articulado. Sus diferentes articulaciones permiten que algunas partes se muevan después de imprimirlo.
+Para este proyecto utilizamos un modelo de camaleón articulado. Sus diferentes articulaciones permiten que algunas partes se muevan después de imprimirlo. Para trabajar con el modelo y revisar su diseño en 3D utilizamos **Blender 3D**.
 
 <div class="gallery">
   <figure>
@@ -27,18 +27,17 @@ Para este proyecto utilizamos un modelo de camaleón articulado. Sus diferentes 
   </figure>
 </div>
 
-### Proceso de trabajo en SOLIDWORKS
+### Proceso de trabajo en Blender 3D
 
-- Descargamos el modelo y sus archivos STL.
-- Importamos el modelo en SOLIDWORKS para observar su estructura y familiarizarnos con sus diferentes partes.
-- Revisamos cómo se encuentran distribuidas las piezas y cómo funcionan las articulaciones.
+- Abrimos el modelo del camaleón en Blender 3D.
+- Revisamos su estructura y sus diferentes partes.
+- Observamos cómo están distribuidas las piezas y cómo funcionan las articulaciones.
 - Identificamos las partes móviles, especialmente los ojos y la mandíbula.
-- Preparamos el modelo para su impresión 3D.
-- Exportamos y utilizamos los archivos correspondientes para realizar la impresión.
+- Preparamos el modelo y los archivos necesarios para su impresión 3D.
 
 ### Impresión en dos impresoras diferentes
 
-El mismo diseño se imprimió en dos impresoras distintas, una de ellas de la marca Bambu. Esto permitió comparar los resultados y observar las diferencias en el acabado.
+El mismo diseño se imprimió en dos impresoras distintas: una de la marca **Bambu** y otra de **Creality**. El camaleón negro que aparece en las fotografías corresponde a la impresión realizada con la impresora Creality. Esto permitió comparar los resultados y observar las diferencias en el acabado.
 
 Para evaluar las impresiones se pueden considerar aspectos como la definición de los detalles, la calidad de las capas, el acabado de la superficie y el funcionamiento de las articulaciones.
 
@@ -60,7 +59,7 @@ Para el segundo modelo utilizamos inteligencia artificial como apoyo para genera
 
 ## 3. Conclusión
 
-Esta actividad nos permitió conocer distintas formas de trabajar con modelos 3D. Con el camaleón aprendimos sobre las piezas articuladas y la importancia de revisar la estructura de un modelo antes de imprimirlo. Por otro lado, con el tigre exploramos cómo la inteligencia artificial puede ayudarnos a generar diseños tridimensionales.
+Esta actividad nos permitió conocer distintas formas de trabajar con modelos 3D. Con el camaleón aprendimos sobre las piezas articuladas, el uso de Blender 3D y la importancia de revisar la estructura de un modelo antes de imprimirlo. Por otro lado, con el tigre exploramos cómo la inteligencia artificial puede ayudarnos a generar diseños tridimensionales.
 
 También fue interesante comparar la impresión de un mismo modelo en dos impresoras diferentes y observar cómo la configuración y las características de cada máquina pueden influir en el resultado.
 
