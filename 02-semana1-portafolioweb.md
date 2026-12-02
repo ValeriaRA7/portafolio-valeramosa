@@ -18,11 +18,11 @@ Esta fue la opción que utilicé porque es la más fácil. Un **Fork** básicame
 
 **Paso 1.** Primero abrí el repositorio plantilla en GitHub.
 
-*[Aquí va una imagen del repositorio original antes de hacer el Fork]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Repositorio original antes de hacer el Fork.</p>
 
 **Paso 2.** Después, en la parte superior derecha, hice clic en el botón **Fork**.
 
-*[Figura 2. Aquí va una captura del botón Fork]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 2. Aquí va una captura del botón Fork.</p>
 
 **Paso 3.** GitHub me llevó a una pantalla donde tenía que configurar la copia del repositorio.
 
@@ -33,7 +33,7 @@ Ahí seleccioné:
 
 Después hice clic en **Create fork**.
 
-*[Figura 3. Configuración y creación del Fork]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 3. Configuración y creación del Fork.</p>
 
 Y listo. Ahora ya tenía una copia completa del proyecto en mi propia cuenta de GitHub, sin tener que descargar y volver a subir todos los archivos manualmente.
 
@@ -47,11 +47,11 @@ Dentro de mi repositorio hice clic en:
 
 **Code → Codespaces → Create codespace on main**
 
-*[Figura 7. Creando un Codespace]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 7. Creando un Codespace.</p>
 
 Después de unos minutos, GitHub abrió el proyecto en un editor parecido a VS Code.
 
-*[Figura 8. Proyecto abierto en Codespaces]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 8. Proyecto abierto en Codespaces.</p>
 
 La primera vez puede tardar un poco mientras se carga todo, pero después ya puedes empezar a modificar los archivos directamente.
 
@@ -79,7 +79,7 @@ url: "https://valeriara7.github.io"
 baseurl: "/portafolio-valeramosa"
 ```
 
-*[Figura 9. Editando el archivo `_config.yml`]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 9. Editando el archivo `_config.yml`.</p>
 
 Es importante que el nombre que pongas en `baseurl` sea exactamente igual al nombre de tu repositorio, porque si no coincide, algunas cosas de la página, como los links o los estilos, pueden dejar de funcionar correctamente.
 
@@ -91,13 +91,13 @@ Después de configurar todo, hice cambios en los archivos del proyecto para pers
 
 Por ejemplo, puedes cambiar el archivo `index.md`, que es uno de los archivos principales del proyecto.
 
-*[Figura 10. Editando uno de los archivos del proyecto]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 10. Editando uno de los archivos del proyecto.</p>
 
 Cuando terminé de hacer el cambio, fui a la sección de **Source Control**, que es el ícono de la rama que aparece en la barra lateral izquierda.
 
 Ahí aparecieron todos los archivos que había modificado.
 
-*[Figura 11. Source Control mostrando los cambios]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 11. Source Control mostrando los cambios.</p>
 
 Después escribí un mensaje explicando qué cambio había hecho. Por ejemplo:
 
@@ -125,7 +125,7 @@ Para eso regresé a mi repositorio en GitHub y entré a:
 
 **Settings → Pages**
 
-*[Figura 13. Entrando a la configuración de GitHub Pages]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 13. Entrando a la configuración de GitHub Pages.</p>
 
 En la sección de **Build and deployment**, configuré:
 
@@ -135,7 +135,7 @@ En la sección de **Build and deployment**, configuré:
 
 Después guardé los cambios.
 
-*[Figura 14. Configuración de GitHub Pages]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 14. Configuración de GitHub Pages.</p>
 
 Una vez configurado, GitHub genera una dirección para poder entrar a la página.
 
@@ -155,11 +155,11 @@ Finalmente, para comprobar que todo había funcionado, regresé al repositorio y
 
 Ahí GitHub muestra el proceso que sigue para construir y publicar la página.
 
-*[Figura 15. Pestaña Actions]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 15. Pestaña Actions.</p>
 
 Busqué el proceso relacionado con **pages build and deployment** y esperé a que apareciera en verde, lo que significa que terminó correctamente.
 
-*[Figura 16. Proceso terminado correctamente]*
+<p class="pending-evidence"><strong>Captura pendiente:</strong> Figura 16. Proceso terminado correctamente.</p>
 
 Después regresé a:
 
