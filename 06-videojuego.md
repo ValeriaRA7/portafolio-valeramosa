@@ -10,7 +10,7 @@ En esta práctica desarrollé **After Dark**, un videojuego de plataformas en 2D
 
 ## Juega aquí
 
-<iframe src="{{ site.baseurl }}/juegos/after-dark/" title="After Dark — videojuego de plataformas" loading="lazy" style="width:100%;height:850px;border:1px solid #26373e;border-radius:8px;background:#05090d;" allow="fullscreen"></iframe>
+<iframe src="{{ site.baseurl }}/juegos/after-dark/" title="After Dark — videojuego de plataformas" loading="lazy" class="game-frame" style="width:100%;height:720px;border:1px solid #26373e;border-radius:12px;background:#05090d;" allow="fullscreen"></iframe>
 
 [**Abrir el juego en una pestaña nueva ↗**]({{ site.baseurl }}/juegos/after-dark/)
 
