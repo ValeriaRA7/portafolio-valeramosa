@@ -49,6 +49,15 @@ Para el segundo modelo utilizamos inteligencia artificial como apoyo para genera
 
 > Diseña un tigre pequeño en 3D, de estilo caricaturesco pero reconocible, con detalles definidos en la cara, las rayas y las patas. El modelo debe ser compacto, estable y fácil de imprimir en una impresora 3D, sin soportes complicados. Su tamaño final debe ser de máximo 5 × 5 cm. Genera un modelo tridimensional sólido, con una base plana para que pueda mantenerse de pie y con detalles suficientemente gruesos para que no se pierdan durante la impresión.
 
+### Resultado de impresión
+
+<div class="gallery">
+  <figure>
+    <img src="{{ '/assets/img/06ed9b72-f2f4-46fa-a8df-3f16bf830064.jpg' | relative_url }}" alt="Tigre geométrico impreso en 3D">
+    <figcaption>Resultado del tigre generado con inteligencia artificial e impreso en 3D.</figcaption>
+  </figure>
+</div>
+
 ### Proceso de trabajo
 
 - Escribimos el prompt con las características que queríamos para el tigre.
@@ -56,6 +65,19 @@ Para el segundo modelo utilizamos inteligencia artificial como apoyo para genera
 - Obtuvimos el archivo 3D para poder prepararlo para impresión.
 - Revisamos el modelo en el programa de laminado (slicer), donde se configura su orientación, tamaño y parámetros de impresión.
 - Finalmente, preparamos el archivo para imprimirlo y obtener la figura física.
+
+### Los dos modelos impresos
+
+<div class="gallery">
+  <figure>
+    <img src="{{ '/assets/img/c292b75b-a601-4261-8f83-6fca13036fd8.jpg' | relative_url }}" alt="Segunda impresión del camaleón articulado">
+    <figcaption>Segunda impresión del camaleón articulado, con un acabado plateado.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/d9c97339-865b-45da-a0a7-18315e5f2d27.jpg' | relative_url }}" alt="Camaleón articulado y tigre impresos en 3D juntos">
+    <figcaption>Los dos modelos terminados: el camaleón articulado y el tigre.</figcaption>
+  </figure>
+</div>
 
 ## 3. Conclusión
 
