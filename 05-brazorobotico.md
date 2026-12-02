@@ -18,14 +18,14 @@ Para esta práctica en pareja, el objetivo fue diseñar y construir un brazo rob
 
 Primero modelamos las piezas en SOLIDWORKS y definimos sus dimensiones para poder fabricarlas. También hicimos la distribución de las piezas sobre el MDF para aprovechar el material.
 
-<div class="gallery" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 18px;">
-  <figure style="margin:0;text-align:center;">
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(3).jpeg" alt="Diseño de una pieza del brazo robótico en SOLIDWORKS" style="width:100%;max-width:240px;height:170px;object-fit:contain;border-radius:6px;">
-    <figcaption style="margin-top:4px;">Modelo de una de las piezas en SOLIDWORKS.</figcaption>
+<div class="gallery">
+  <figure>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(3).jpeg" alt="Diseño de una pieza del brazo robótico en SOLIDWORKS">
+    <figcaption>Modelo de una de las piezas en SOLIDWORKS.</figcaption>
   </figure>
-  <figure style="margin:0;text-align:center;">
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(2).jpeg" alt="Distribución y medidas de las piezas sobre MDF" style="width:100%;max-width:240px;height:170px;object-fit:contain;border-radius:6px;">
-    <figcaption style="margin-top:4px;">Medidas y distribución de las piezas para el corte.</figcaption>
+  <figure>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(2).jpeg" alt="Distribución y medidas de las piezas sobre MDF">
+    <figcaption>Medidas y distribución de las piezas para el corte.</figcaption>
   </figure>
 </div>
 
@@ -33,14 +33,14 @@ Primero modelamos las piezas en SOLIDWORKS y definimos sus dimensiones para pode
 
 Con los planos listos, cortamos las piezas en MDF de 3 mm. Después las unimos con pegamento y montamos los servomotores en la estructura. El ensamble requirió paciencia para mantener las piezas alineadas y dejar que el pegamento secara bien.
 
-<div class="gallery" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 18px;">
-  <figure style="margin:0;text-align:center;">
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37.jpeg" alt="Piezas de MDF cortadas para fabricar el brazo robótico" style="width:100%;max-width:240px;height:170px;object-fit:contain;border-radius:6px;">
-    <figcaption style="margin-top:4px;">Piezas de MDF después del corte láser.</figcaption>
+<div class="gallery">
+  <figure>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37.jpeg" alt="Piezas de MDF cortadas para fabricar el brazo robótico">
+    <figcaption>Piezas de MDF después del corte láser.</figcaption>
   </figure>
-  <figure style="margin:0;text-align:center;">
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(1).jpeg" alt="Primer ensamble del brazo con servomotores" style="width:100%;max-width:240px;height:170px;object-fit:contain;border-radius:6px;">
-    <figcaption style="margin-top:4px;">Ensamble inicial con los servomotores.</figcaption>
+  <figure>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(1).jpeg" alt="Primer ensamble del brazo con servomotores">
+    <figcaption>Ensamble inicial con los servomotores.</figcaption>
   </figure>
 </div>
 
@@ -58,7 +58,7 @@ En la actividad también trabajé con el robot gris. En equipo logramos pasar la
 
 En el video se muestra una parte de la demostración del proyecto.
 
-<video controls playsinline preload="metadata" style="display:block;width:100%;max-width:520px;height:auto;margin:8px 0 16px;">
+<video controls playsinline preload="metadata" width="100%">
   <source src="/portafolio-valeramosa/assets/img/videorobot.mp4" type="video/mp4">
   Tu navegador no puede reproducir este video.
 </video>
