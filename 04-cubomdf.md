@@ -40,31 +40,31 @@ A continuación se muestran las fotografías del proceso, desde la preparación 
 
 <div class="gallery">
   <figure>
-    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20.jpeg" alt="Evidencia 1 del proyecto del cubo MDF">
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20.jpeg" alt="Evidencia 1 del proyecto del cubo MDF">
     <figcaption>Preparación del diseño del cubo.</figcaption>
   </figure>
   <figure>
-    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(1).jpeg" alt="Evidencia 2 del proyecto del cubo MDF">
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(1).jpeg" alt="Evidencia 2 del proyecto del cubo MDF">
     <figcaption>Diseño y distribución de las piezas.</figcaption>
   </figure>
   <figure>
-    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(2).jpeg" alt="Evidencia 3 del proyecto del cubo MDF">
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(2).jpeg" alt="Evidencia 3 del proyecto del cubo MDF">
     <figcaption>Preparación del archivo para el corte.</figcaption>
   </figure>
   <figure>
-    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(3).jpeg" alt="Evidencia 4 del proyecto del cubo MDF">
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(3).jpeg" alt="Evidencia 4 del proyecto del cubo MDF">
     <figcaption>Proceso de fabricación de las piezas.</figcaption>
   </figure>
   <figure>
-    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(4).jpeg" alt="Evidencia 5 del proyecto del cubo MDF">
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(4).jpeg" alt="Evidencia 5 del proyecto del cubo MDF">
     <figcaption>Piezas obtenidas después del corte.</figcaption>
   </figure>
   <figure>
-    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(5).jpeg" alt="Evidencia 6 del proyecto del cubo MDF">
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(5).jpeg" alt="Evidencia 6 del proyecto del cubo MDF">
     <figcaption>Ensamble de las piezas de MDF.</figcaption>
   </figure>
   <figure>
-    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(6).jpeg" alt="Evidencia 7 del proyecto del cubo MDF">
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(6).jpeg" alt="Evidencia 7 del proyecto del cubo MDF">
     <figcaption>Resultado del proyecto.</figcaption>
   </figure>
 </div>
