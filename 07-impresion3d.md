@@ -25,7 +25,17 @@ Para este proyecto utilizamos un modelo de camaleón articulado. Sus diferentes 
     <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08 (2).jpeg' | relative_url }}" alt="Otra vista del camaleón impreso en 3D">
     <figcaption>Otra vista del resultado de impresión.</figcaption>
   </figure>
+  <figure>
+    <img src="{{ '/assets/img/c292b75b-a601-4261-8f83-6fca13036fd8.jpg' | relative_url }}" alt="Segunda impresión del camaleón articulado en color gris">
+    <figcaption>Segunda impresión del camaleón articulado, en color gris.</figcaption>
+  </figure>
 </div>
+
+### Comparación entre las dos impresiones del camaleón
+
+El camaleón negro fue impreso en una **Creality V6**. La impresora utilizada para el camaleón gris todavía está por identificar, así que no le atribuyo un modelo específico.
+
+Al comparar ambas piezas, me gustó más cómo quedó la impresión del camaleón gris: su superficie se ve un poco más suave y el acabado general me convenció más. Esta comparación permite apreciar cómo puede variar el acabado entre dos impresiones del mismo diseño.
 
 ### Proceso de trabajo en Blender 3D
 
@@ -68,14 +78,16 @@ Para el segundo modelo utilizamos inteligencia artificial como apoyo para genera
 
 ### Los dos modelos impresos
 
+La impresora utilizada para el tigre todavía está por confirmar.
+
 <div class="gallery">
   <figure>
-    <img src="{{ '/assets/img/c292b75b-a601-4261-8f83-6fca13036fd8.jpg' | relative_url }}" alt="Segunda impresión del camaleón articulado">
-    <figcaption>Segunda impresión del camaleón articulado, con un acabado plateado.</figcaption>
+    <img src="{{ '/assets/img/06ed9b72-f2f4-46fa-a8df-3f16bf830064.jpg' | relative_url }}" alt="Tigre geométrico impreso en 3D">
+    <figcaption>Tigre geométrico después de la impresión 3D. La impresora está por identificar.</figcaption>
   </figure>
   <figure>
-    <img src="{{ '/assets/img/d9c97339-865b-45da-a0a7-18315e5f2d27.jpg' | relative_url }}" alt="Camaleón articulado y tigre impresos en 3D juntos">
-    <figcaption>Los dos modelos terminados: el camaleón articulado y el tigre.</figcaption>
+    <img src="{{ '/assets/img/d9c97339-865b-45da-a0a7-18315e5f2d27.jpg' | relative_url }}" alt="Camaleón gris y tigre impresos en 3D juntos">
+    <figcaption>Los dos modelos impresos: el camaleón gris y el tigre.</figcaption>
   </figure>
 </div>
 
