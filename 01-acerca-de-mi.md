@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Acerca de Mí
-nav_order: 2
+nav_order: 1
 ---
 
 # Acerca de mí
