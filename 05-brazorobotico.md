@@ -37,3 +37,40 @@ Conectamos los servos al Arduino y configuramos las entradas analógicas con los
 
 ## Pruebas y Evaluación
 Durante las pruebas logramos que el robot cumpliera con lo pedido: agarrar la pelota y sostenerla durante los 5 segundos requeridos operándolo manualmente con los potenciómetros (incluso nos sirvió para los videos de evidencia de la evaluación).
+
+## Evidencia del proyecto
+
+Estas fotografías muestran parte del trabajo realizado con el brazo robótico, desde su construcción hasta las pruebas de funcionamiento.
+
+<div class="gallery">
+  <figure>
+    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37.jpeg" alt="Brazo robótico durante el proyecto">
+    <figcaption>Vista del proyecto.</figcaption>
+  </figure>
+  <figure>
+    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(1).jpeg" alt="Brazo robótico y sus componentes">
+    <figcaption>Componentes y estructura.</figcaption>
+  </figure>
+  <figure>
+    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(2).jpeg" alt="Ensamble del brazo robótico">
+    <figcaption>Ensamble del robot.</figcaption>
+  </figure>
+  <figure>
+    <img src="assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(3).jpeg" alt="Pruebas del brazo robótico">
+    <figcaption>Pruebas de funcionamiento.</figcaption>
+  </figure>
+</div>
+
+## Prueba con los robots
+
+En la actividad trabajé con el robot gris. También logramos pasar la pelota utilizando los otros dos robots, así que pudimos completar el reto en equipo.
+
+## Video de evidencia
+
+En el siguiente video se puede ver una parte de la demostración del proyecto:
+
+<video controls playsinline preload="metadata" width="100%">
+  <source src="assets/img/videorobot.mp4" type="video/mp4">
+  Tu navegador no puede reproducir este video.
+</video>
+
