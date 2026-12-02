@@ -20,29 +20,22 @@ Primero modelamos las piezas en SOLIDWORKS y definimos sus dimensiones para pode
 
 <div class="gallery">
   <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(3).jpeg" alt="Diseño de una pieza del brazo robótico en SOLIDWORKS">
-    <figcaption>Modelo de una de las piezas en SOLIDWORKS.</figcaption>
+    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08.jpeg' | relative_url }}" alt="Diseño del brazo robótico en SOLIDWORKS">
+    <figcaption>Diseño del proyecto y preparación de las piezas.</figcaption>
   </figure>
   <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(2).jpeg" alt="Distribución y medidas de las piezas sobre MDF">
-    <figcaption>Medidas y distribución de las piezas para el corte.</figcaption>
+    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08 (1).jpeg' | relative_url }}" alt="Piezas y estructura del brazo robótico">
+    <figcaption>Detalle del proceso de fabricación y armado.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08 (2).jpeg' | relative_url }}" alt="Brazo robótico terminado">
+    <figcaption>Resultado del brazo robótico.</figcaption>
   </figure>
 </div>
 
 ## Fabricación y ensamble
 
 Con los planos listos, cortamos las piezas en MDF de 3 mm. Después las unimos con pegamento y montamos los servomotores en la estructura. El ensamble requirió paciencia para mantener las piezas alineadas y dejar que el pegamento secara bien.
-
-<div class="gallery">
-  <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37.jpeg" alt="Piezas de MDF cortadas para fabricar el brazo robótico">
-    <figcaption>Piezas de MDF después del corte láser.</figcaption>
-  </figure>
-  <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.35.37%20(1).jpeg" alt="Primer ensamble del brazo con servomotores">
-    <figcaption>Ensamble inicial con los servomotores.</figcaption>
-  </figure>
-</div>
 
 ## Programación y electrónica
 
@@ -54,11 +47,16 @@ Durante las pruebas conseguimos que el brazo agarrara la pelota y la sostuviera 
 
 En la actividad también trabajé con el robot gris. En equipo logramos pasar la pelota utilizando los otros dos robots y completar el reto.
 
-## Video de evidencia
+## Videos de evidencia
 
-En el video se muestra una parte de la demostración del proyecto.
+En el video se muestra la demostración del brazo robótico y parte de las pruebas realizadas.
 
-<video controls playsinline preload="metadata" width="100%">
-  <source src="/portafolio-valeramosa/assets/img/videorobot.mp4" type="video/mp4">
-  Tu navegador no puede reproducir este video.
-</video>
+<div class="gallery">
+  <figure>
+    <video controls playsinline preload="metadata" width="100%">
+      <source src="{{ '/assets/img/videorobot.mp4' | relative_url }}" type="video/mp4">
+      Tu navegador no puede reproducir este video.
+    </video>
+    <figcaption>Demostración del brazo robótico.</figcaption>
+  </figure>
+</div>
