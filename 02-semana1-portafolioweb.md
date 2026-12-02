@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Semana 1: Portafolio Web
-nav_order: 3
+title: Cómo lo hice
+nav_order: 2
 ---
 
 ## 2. ¿Cómo lo hice?
