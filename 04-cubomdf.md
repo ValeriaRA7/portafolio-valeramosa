@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Cubo Corte Láser
-nav_order: 5
+nav_order: 4
 ---
 # Elaboración de un cubo
 En esta práctica usamos SOLIDWORKS para diseñar un cubo desde cero y luego cortarlo en madera MDF con la cortadora láser. El objetivo de la semana era agarrarle la onda a SOLIDWORKS, saber cómo preparar los archivos para corte y aprender a operar la máquina. Elegimos MDF porque es fácil de cortar, aguanta bien y da buena precisión.
