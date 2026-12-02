@@ -6,19 +6,31 @@ nav_exclude: true
 
 # Mi portafolio
 
-Este es mi portafolio de prácticas y proyectos. Aquí voy guardando lo que he trabajado durante el curso, desde actividades de diseño y programación hasta proyectos que fui armando paso a paso. La idea es tener todo organizado y poder ver cómo han ido mejorando mis trabajos.
+¡Hola! Este es mi portafolio de **Ingeniería Mecatrónica**. Aquí reúno prácticas y proyectos en los que he trabajado con diseño CAD, electrónica, programación, fabricación digital y robótica. Cada sección muestra parte del proceso, las herramientas que utilicé y los resultados que fui obteniendo.
 
-## Proyectos
+## Explora mis proyectos
 
-- [**Acerca de mí**](01-acerca-de-mi.md): una pequeña presentación.
-- [**Semana 1: Portafolio web**](02-semana1-portafolioweb.md): primeros pasos con la página y su estructura.
-- [**Arduino 1: 2026**](03-arduino1-2026.md): práctica con componentes electrónicos.
-- [**Cubo MDF**](04-cubomdf.md): proyecto de construcción.
-- [**Brazo robótico**](05-brazorobotico.md): trabajo relacionado con mecanismos y robótica.
-- [**Videojuego: After Dark**](06-videojuego.md): videojuego de plataformas en 2D con estética cyberpunk, personajes seleccionables, agentes y tres niveles de dificultad progresiva.
+<div class="project-grid">
+  <a class="project-card" href="{{ '/01-acerca-de-mi/' | relative_url }}"><strong>Acerca de mí</strong><span>Quién soy, qué me interesa y cómo me gusta aprender.</span></a>
+  <a class="project-card" href="{{ '/02-semana1-portafolioweb/' | relative_url }}"><strong>Cómo lo hice</strong><span>Creación del sitio, GitHub, Codespaces y personalización.</span></a>
+  <a class="project-card" href="{{ '/03-arduino1-2026/' | relative_url }}"><strong>Arduino</strong><span>Prácticas de entradas, salidas digitales y servomotores.</span></a>
+  <a class="project-card" href="{{ '/04-cubomdf/' | relative_url }}"><strong>Cubo MDF</strong><span>Diseño en SOLIDWORKS, corte láser y ensamble.</span></a>
+  <a class="project-card" href="{{ '/05-brazorobotico/' | relative_url }}"><strong>Brazo robótico</strong><span>Diseño, fabricación, control con Arduino y pruebas.</span></a>
+  <a class="project-card" href="{{ '/06-videojuego/' | relative_url }}"><strong>After Dark</strong><span>Videojuego 2D desarrollado con HTML, CSS y JavaScript.</span></a>
+  <a class="project-card" href="{{ '/07-impresion3d/' | relative_url }}"><strong>Impresión 3D</strong><span>Camaleón articulado, Blender 3D y diseño de un tigre.</span></a>
+  <a class="project-card" href="{{ '/08-proyectofinal/' | relative_url }}"><strong>Proyecto final · CNC Plotter</strong><span>Documentación del desarrollo de una máquina CNC de tres ejes.</span></a>
+</div>
 
 ## Proyecto destacado: After Dark
 
-En esta práctica hice un videojuego llamado **After Dark**, inspirado en la atmósfera de *The Matrix*. El objetivo es escapar de los agentes y encontrar una cabina telefónica al final de cada nivel. Incluye cuatro personajes con diseños y habilidades diferentes, recorridos variados y una introducción animada estilo terminal.
+<div class="featured-project">
+  **Una aventura de plataformas dentro de una simulación.**
 
-[**Ver el videojuego y el proceso ↗**](06-videojuego.md)
+  After Dark es un videojuego inspirado en la estética de *The Matrix*. Incluye cuatro personajes con habilidades distintas, tres sectores con dificultad progresiva, agentes que persiguen al jugador, objetos secretos y un enfrentamiento final.
+
+  [**Conocer el proyecto y jugar After Dark →**]({{ '/06-videojuego/' | relative_url }})
+</div>
+
+## Enfoque del portafolio
+
+Mi intención es mostrar tanto los resultados como el trabajo que hay detrás: desde el diseño y la preparación de archivos hasta la programación, el montaje, las pruebas y los ajustes. Algunos proyectos siguen en desarrollo, así que iré completando su documentación conforme avance el trabajo.
