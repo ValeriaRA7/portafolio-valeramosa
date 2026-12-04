@@ -67,7 +67,7 @@ El sistema electrónico recibe las instrucciones y las convierte en señales par
 
 El firmware utilizado es **GRBL 1.1**, que interpreta los comandos de movimiento. La conexión con la computadora se realiza por USB y **OpenBuilds CONTROL** funciona como *sender*: permite conectarse a la máquina, mover los ejes manualmente, enviar comandos y ejecutar archivos G-code.
 
-## 3. Del diseño digital al movimiento
+## 4. Del diseño digital al movimiento
 
 Para comprobar el funcionamiento nos enfocamos en el requisito del proyecto: **dibujar un cuadrado**. La máquina recibía las instrucciones de movimiento mediante G-code y, al ejecutarlas, los ejes X y Y recorrían los lados de la figura. No llegamos a utilizar FabModules ni a desarrollar un flujo de conversión de imágenes a trayectorias; esa etapa no formó parte de lo que alcanzamos a realizar. La herramienta considerada en la propuesta era un plumón sujeto a un portalápiz.
 
@@ -83,13 +83,13 @@ El G-code es un conjunto de instrucciones que indica a la máquina cómo moverse
 
 Por ejemplo, un archivo puede indicar que la herramienta se coloque en una posición, trace una trayectoria y después se levante para terminar el dibujo.
 
-## 4. Calibración
+## 5. Calibración
 
 Para que el cuadrado tenga las dimensiones indicadas en el código, los desplazamientos de los ejes deben corresponder con las distancias reales. En una CNC esto se ajusta mediante la calibración de **steps/mm**, que relaciona los pasos del motor con el desplazamiento lineal. El valor depende del motor, del microstepping del driver y del husillo utilizado.
 
 La calibración se comprueba realizando movimientos de prueba y midiendo el recorrido. No incluimos valores numéricos porque no contamos con un registro verificado de los ajustes finales.
 
-## 5. Proceso de armado
+## 6. Proceso de armado
 
 Estas fotografías muestran distintas etapas del montaje: el ensamble de la estructura, la colocación de soportes y mecanismos, y la integración de los motores y conexiones electrónicas.
 
@@ -112,7 +112,7 @@ Estas fotografías muestran distintas etapas del montaje: el ensamble de la estr
   </figure>
 </div>
 
-## 6. Prueba de funcionamiento
+## 7. Prueba de funcionamiento
 
 En el siguiente video se observa la máquina ejecutando el código de prueba. La demostración corresponde al funcionamiento que alcanzamos: movimiento de los ejes X y Y para realizar la figura solicitada, un cuadrado.
 
