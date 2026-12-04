@@ -1,102 +1,91 @@
 ---
 layout: default
-title: Impresion 3D
+title: Impresión 3D
 nav_order: 7
 ---
 
 # Impresión 3D
 
-En esta actividad trabajamos con dos modelos diferentes para impresión 3D. El primero fue un camaleón articulado y el segundo fue un tigre diseñado con ayuda de inteligencia artificial. El objetivo fue conocer el proceso de preparación de los modelos y observar los resultados de su impresión.
+En esta actividad trabajamos con dos modelos para impresión 3D: un **camaleón articulado** y un **tigre diseñado con apoyo de inteligencia artificial**. El trabajo permitió explorar el uso de modelos tridimensionales, revisar archivos en Blender 3D y observar cómo se materializan los diseños mediante impresión 3D.
 
 ## 1. Camaleón articulado
 
-Para este proyecto utilizamos un modelo de camaleón articulado. Sus diferentes articulaciones permiten que algunas partes se muevan después de imprimirlo. Para trabajar con el modelo y revisar su diseño en 3D utilizamos **Blender 3D**.
+Trabajamos con un modelo de camaleón cuyas articulaciones permiten mover distintas partes después de la impresión. Utilizamos **Blender 3D** para revisar el modelo y observar su estructura y sus elementos móviles.
+
+### Preparación del modelo
+
+Las siguientes capturas muestran el camaleón dentro del programa de laminado de la impresora Creality. En ellas se puede observar el modelo colocado sobre la cama de impresión y la configuración de escala antes de generar el archivo de fabricación.
 
 <div class="gallery">
   <figure>
-    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08.jpeg' | relative_url }}" alt="Camaleón articulado impreso en 3D">
-    <figcaption>Vista general del camaleón articulado.</figcaption>
+    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08.jpeg' | relative_url }}" alt="Camaleón articulado preparado en el laminador de Creality">
+    <figcaption>Preparación del modelo en el laminador de Creality.</figcaption>
   </figure>
   <figure>
-    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08 (1).jpeg' | relative_url }}" alt="Detalle del camaleón articulado">
-    <figcaption>Detalle de las partes y articulaciones.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08 (2).jpeg' | relative_url }}" alt="Otra vista del camaleón impreso en 3D">
-    <figcaption>Otra vista del resultado de impresión.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/img/c292b75b-a601-4261-8f83-6fca13036fd8.jpg' | relative_url }}" alt="Segunda impresión del camaleón articulado en color gris">
-    <figcaption>Segunda impresión del camaleón articulado, en color gris.</figcaption>
+    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08 (1).jpeg' | relative_url }}" alt="Escala y dimensiones del camaleón en el laminador">
+    <figcaption>Ajuste de escala y dimensiones antes de laminar.</figcaption>
   </figure>
 </div>
 
-### Comparación entre las dos impresiones del camaleón
+### Comparación de las impresiones
 
-El camaleón negro fue impreso en una **Creality V6**. La impresora utilizada para el camaleón gris todavía está por identificar, así que no le atribuyo un modelo específico.
+El mismo diseño se imprimió en dos equipos. El **camaleón negro** corresponde a la impresión realizada en la **Creality V6**; el **camaleón gris** fue impreso con ayuda del profesor en otra máquina.
 
-Al comparar ambas piezas, me gustó más cómo quedó la impresión del camaleón gris: su superficie se ve un poco más suave y el acabado general me convenció más. Esta comparación permite apreciar cómo puede variar el acabado entre dos impresiones del mismo diseño.
+<div class="gallery">
+  <figure>
+    <img src="{{ '/assets/img/WhatsApp Image 2026-12-01 at 21.46.08 (2).jpeg' | relative_url }}" alt="Camaleón articulado negro impreso en la Creality V6">
+    <figcaption>Camaleón negro: impresión realizada en la Creality V6.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/c292b75b-a601-4261-8f83-6fca13036fd8.jpg' | relative_url }}" alt="Camaleón articulado gris impreso con ayuda del profesor">
+    <figcaption>Camaleón gris: impresión realizada con apoyo del profesor en otra impresora.</figcaption>
+  </figure>
+</div>
 
-### Proceso de trabajo en Blender 3D
+**¿Cuál tiene un acabado más profesional?** A partir de las fotografías, el camaleón gris presenta una apariencia más uniforme: las superficies se ven más limpias y las líneas de capa son menos evidentes. Por eso, visualmente elegiría la impresión gris como la de acabado más profesional. El camaleón negro también conserva su forma articulada, pero en la fotografía se distinguen más las líneas de impresión y algunas irregularidades superficiales.
 
-- Abrimos el modelo del camaleón en Blender 3D.
-- Revisamos su estructura y sus diferentes partes.
-- Observamos cómo están distribuidas las piezas y cómo funcionan las articulaciones.
-- Identificamos las partes móviles, especialmente los ojos y la mandíbula.
-- Preparamos el modelo y los archivos necesarios para su impresión 3D.
+Esta valoración se refiere únicamente al **acabado visible de las piezas**. No permite concluir que una impresora sea mejor que la otra, porque también influyen el material, la altura de capa, la velocidad, la temperatura, la orientación y otros parámetros de impresión.
 
-### Impresión en dos impresoras diferentes
+### Revisión del modelo en Blender 3D
 
-El mismo diseño se imprimió en dos impresoras distintas: una de la marca **Bambu** y otra de **Creality**. El camaleón negro que aparece en las fotografías corresponde a la impresión realizada con la impresora Creality. Esto permitió comparar los resultados y observar las diferencias en el acabado.
-
-Para evaluar las impresiones se pueden considerar aspectos como la definición de los detalles, la calidad de las capas, el acabado de la superficie y el funcionamiento de las articulaciones.
+Durante el trabajo con el camaleón utilizamos Blender 3D para observar el modelo tridimensional, revisar la distribución de sus partes y reconocer cómo están planteadas sus articulaciones. El diseño incluye elementos móviles, como la mandíbula y los ojos, además de las secciones articuladas del cuerpo.
 
 ## 2. Tigre diseñado con inteligencia artificial
 
-Para el segundo modelo utilizamos inteligencia artificial como apoyo para generar un diseño de un tigre pequeño. La idea era obtener una figura reconocible, con detalles en la cara, las rayas y las patas, que pudiera imprimirse en 3D.
+Para el segundo modelo utilizamos inteligencia artificial como apoyo para generar una propuesta de un tigre pequeño. Buscábamos una figura reconocible, con detalles en la cara, las rayas y las patas, y con dimensiones adecuadas para una impresión compacta.
 
 **Prompt utilizado:**
 
 > Diseña un tigre pequeño en 3D, de estilo caricaturesco pero reconocible, con detalles definidos en la cara, las rayas y las patas. El modelo debe ser compacto, estable y fácil de imprimir en una impresora 3D, sin soportes complicados. Su tamaño final debe ser de máximo 5 × 5 cm. Genera un modelo tridimensional sólido, con una base plana para que pueda mantenerse de pie y con detalles suficientemente gruesos para que no se pierdan durante la impresión.
 
-### Resultado de impresión
+### Resultado
 
 <div class="gallery">
   <figure>
     <img src="{{ '/assets/img/06ed9b72-f2f4-46fa-a8df-3f16bf830064.jpg' | relative_url }}" alt="Tigre geométrico impreso en 3D">
-    <figcaption>Resultado del tigre generado con inteligencia artificial e impreso en 3D.</figcaption>
+    <figcaption>Resultado físico del tigre generado con apoyo de inteligencia artificial.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/d9c97339-865b-45da-a0a7-18315e5f2d27.jpg' | relative_url }}" alt="Tigre y camaleón impresos en 3D">
+    <figcaption>Vista conjunta de dos de los modelos fabricados durante la actividad.</figcaption>
   </figure>
 </div>
 
 ### Proceso de trabajo
 
-- Escribimos el prompt con las características que queríamos para el tigre.
-- Utilizamos la inteligencia artificial para generar la propuesta del modelo.
-- Obtuvimos el archivo 3D para poder prepararlo para impresión.
-- Revisamos el modelo en el programa de laminado (slicer), donde se configura su orientación, tamaño y parámetros de impresión.
-- Finalmente, preparamos el archivo para imprimirlo y obtener la figura física.
+1. Definimos las características y dimensiones que debía tener el tigre.
+2. Redactamos un prompt para generar una propuesta tridimensional.
+3. Revisamos el modelo obtenido y lo preparamos para impresión.
+4. En el programa de laminado se ajustan aspectos como la orientación, la escala y los parámetros de fabricación.
+5. Finalmente, obtuvimos la pieza física.
 
-### Los dos modelos impresos
-
-La impresora utilizada para el tigre todavía está por confirmar.
-
-<div class="gallery">
-  <figure>
-    <img src="{{ '/assets/img/06ed9b72-f2f4-46fa-a8df-3f16bf830064.jpg' | relative_url }}" alt="Tigre geométrico impreso en 3D">
-    <figcaption>Tigre geométrico después de la impresión 3D. La impresora está por identificar.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/img/d9c97339-865b-45da-a0a7-18315e5f2d27.jpg' | relative_url }}" alt="Camaleón gris y tigre impresos en 3D juntos">
-    <figcaption>Los dos modelos impresos: el camaleón gris y el tigre.</figcaption>
-  </figure>
-</div>
+La impresora utilizada para el tigre no está identificada en la evidencia disponible, por lo que no se le atribuye un modelo específico.
 
 ## 3. Conclusión
 
-Esta actividad nos permitió conocer distintas formas de trabajar con modelos 3D. Con el camaleón aprendimos sobre las piezas articuladas, el uso de Blender 3D y la importancia de revisar la estructura de un modelo antes de imprimirlo. Por otro lado, con el tigre exploramos cómo la inteligencia artificial puede ayudarnos a generar diseños tridimensionales.
+Esta actividad permitió explorar distintas etapas del trabajo con impresión 3D: revisar modelos digitales, preparar piezas en un laminador y observar los resultados físicos. El camaleón permitió comparar dos impresiones del mismo diseño y analizar sus acabados, mientras que el tigre mostró cómo la inteligencia artificial puede servir como punto de partida para proponer un objeto tridimensional. También aprendimos que el resultado final depende tanto del modelo como de los parámetros y las condiciones de impresión.
 
-También fue interesante comparar la impresión de un mismo modelo en dos impresoras diferentes y observar cómo la configuración y las características de cada máquina pueden influir en el resultado.
+## Referencias
 
-# Referencias
-
-Inteligencia artificial: utilizada como apoyo para generar la propuesta del tigre.
+- Blender 3D: herramienta utilizada para revisar el modelo del camaleón.
+- Inteligencia artificial: apoyo para generar la propuesta tridimensional del tigre.
