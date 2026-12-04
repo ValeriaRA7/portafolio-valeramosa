@@ -6,76 +6,62 @@ nav_order: 4
 
 # Elaboración de un cubo en MDF
 
-En esta práctica diseñamos un cubo en **SOLIDWORKS** y fabricamos sus piezas con una cortadora láser. El objetivo era familiarizarnos con el modelado CAD, preparar archivos para fabricación digital y conocer el proceso de corte y ensamble.
+En esta práctica diseñamos las piezas de un cubo y las fabricamos con una cortadora láser. El proyecto nos permitió trabajar con el diseño digital, preparar los archivos para corte y comprobar el ensamble de las piezas físicas.
 
-## 1. Diseño de las piezas en SOLIDWORKS
+## 1. Preparación del diseño
 
-Modelamos por separado las caras del cubo y cuidamos sus dimensiones para que pudieran encajar durante el armado. El diseño se dividió en dos tipos de piezas:
-
-- **Tapas:** dos piezas iguales que forman las caras superior e inferior.
-- **Laterales:** cuatro piezas iguales que forman las paredes del cubo.
+Primero definimos la geometría de las piezas para que pudieran unirse mediante ranuras y pestañas. El diseño se trabajó en SOLIDWORKS y después se preparó para fabricación. Las fotografías disponibles de esta etapa muestran la revisión y limpieza del contorno digital, no el modelado dentro de SOLIDWORKS.
 
 <div class="gallery">
   <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20.jpeg" alt="Modelo CAD de las tapas del cubo en SOLIDWORKS">
-    <figcaption>Modelado de las tapas: se fabricaron dos piezas iguales.</figcaption>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(4).jpeg" alt="Revisión del contorno de una pieza en la herramienta DXF/DWG Cleanup">
+    <figcaption>Revisión y limpieza del contorno de la pieza antes de fabricar.</figcaption>
   </figure>
   <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(1).jpeg" alt="Modelo CAD de los laterales del cubo">
-    <figcaption>Modelado de los laterales: se fabricaron cuatro piezas iguales.</figcaption>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(6).jpeg" alt="Archivo de la pieza abierto en el navegador para revisar su forma">
+    <figcaption>Vista del perfil de la pieza en el archivo preparado para impresión o revisión.</figcaption>
   </figure>
 </div>
 
-## 2. Preparación de los archivos para corte
+## 2. Preparación del archivo para la cortadora
 
-Una vez terminado el diseño, preparamos los archivos para la cortadora láser:
-
-1. **Exportación a DXF:** guardamos la geometría de las piezas en formato DXF.
-2. **Conversión a PDF:** convertimos los archivos para trabajar con el formato que utilizamos en el software de la cortadora.
-3. **Revisión:** comprobamos la escala, las líneas y las dimensiones antes de fabricar las piezas.
-
-<figure>
-  <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(2).jpeg" alt="Preparación y conversión del archivo para corte láser">
-  <figcaption>Preparación del archivo digital antes de enviarlo a la cortadora.</figcaption>
-</figure>
-
-## 3. Corte láser y fabricación
-
-Para fabricar las piezas utilizamos MDF y una cortadora láser Glowforge. En el software de la máquina configuramos los parámetros de corte que utilizamos durante la práctica:
-
-| Parámetro | Valor |
-|---|---:|
-| Velocidad | 125 |
-| Potencia | 80 |
-
-Estos valores corresponden a la configuración utilizada en nuestra práctica. Después de revisar el trazado y los parámetros, enviamos el diseño a corte.
+Después de definir las piezas, organizamos sus contornos en el área de trabajo del software de la cortadora. Revisamos que las formas estuvieran acomodadas y listas para enviarse a la máquina.
 
 <div class="gallery">
   <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(3).jpeg" alt="Software de la cortadora láser durante la preparación del corte">
-    <figcaption>Preparación del trabajo en el software de la cortadora.</figcaption>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(5).jpeg" alt="Piezas acomodadas en el software de la cortadora láser">
+    <figcaption>Acomodo de los perfiles de las piezas en el área de trabajo del software.</figcaption>
+  </figure>
+</div>
+
+## 3. Corte láser
+
+Utilizamos MDF y una cortadora láser Glowforge para fabricar las piezas. Durante el proceso se observa el material dentro de la máquina y, posteriormente, la placa con los contornos ya cortados.
+
+<div class="gallery">
+  <figure>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(3).jpeg" alt="Cortadora láser Glowforge durante el proceso de corte">
+    <figcaption>Proceso de corte del MDF dentro de la cortadora láser.</figcaption>
   </figure>
   <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(4).jpeg" alt="Piezas de MDF después del corte láser">
-    <figcaption>Piezas obtenidas después del corte láser.</figcaption>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(2).jpeg" alt="Placa de MDF con las piezas recortadas y piezas sueltas">
+    <figcaption>Placa después del corte y algunas piezas retiradas del material.</figcaption>
+  </figure>
+  <figure>
+    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(1).jpeg" alt="Piezas de MDF cortadas colocadas sobre una mesa">
+    <figcaption>Piezas individuales después de separarlas de la placa.</figcaption>
   </figure>
 </div>
 
 ## 4. Ensamble y resultado final
 
-Con las piezas cortadas, realizamos el ensamble para formar el cubo. Esta etapa permitió comprobar si las dimensiones y uniones diseñadas en SOLIDWORKS eran adecuadas para que las caras encajaran.
+Por último, unimos las piezas mediante sus pestañas y ranuras hasta formar el cubo. La fotografía muestra el resultado físico terminado.
 
-<div class="gallery">
-  <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(5).jpeg" alt="Proceso de ensamble del cubo de MDF">
-    <figcaption>Ensamble de las piezas cortadas.</figcaption>
-  </figure>
-  <figure>
-    <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20%20(6).jpeg" alt="Cubo de MDF terminado">
-    <figcaption>Resultado final del cubo ensamblado.</figcaption>
-  </figure>
-</div>
+<figure>
+  <img src="/portafolio-valeramosa/assets/img/WhatsApp%20Image%202026-12-01%20at%2021.24.20.jpeg" alt="Cubo de MDF ensamblado y terminado">
+  <figcaption>Resultado final: cubo ensamblado con las piezas cortadas en MDF.</figcaption>
+</figure>
 
 ## 5. Conclusión
 
-La práctica nos permitió recorrer el flujo de fabricación digital: modelar las piezas en SOLIDWORKS, preparar los archivos en formatos adecuados, configurar el corte láser y ensamblar el producto físico. También comprobamos la importancia de revisar las medidas y la escala antes de fabricar, ya que de ello depende que las piezas puedan unirse correctamente.
+La práctica nos permitió seguir varias etapas de fabricación digital: preparar el diseño, revisar los archivos, acomodar las piezas para el corte láser y ensamblar el producto. También comprobamos que la precisión de los contornos y de las uniones es importante para que las piezas encajen correctamente.
