@@ -7,7 +7,7 @@ nav_order: 8
 # Proyecto Final: CNC Plotter
 
 <blockquote>
-**Estado del proyecto: en desarrollo.** Esta página reúne la información técnica y los avances documentados hasta ahora. La evidencia fotográfica y los resultados de las pruebas se agregarán conforme se complete la construcción y puesta a punto de la máquina.
+**Estado del proyecto: armado y con prueba de funcionamiento.** La máquina ya se muestra ejecutando instrucciones mediante G-code. En esta página se documentan el proceso de armado y una prueba de funcionamiento; los ajustes y la calibración que falten se podrán agregar conforme avance el proyecto.
 </blockquote>
 
 ## Introducción
@@ -92,6 +92,38 @@ El flujo general consiste en partir de un diseño, preparar sus trayectorias y g
 
 De esta manera, el diseño digital se transforma en instrucciones que la CNC puede interpretar y ejecutar.
 
+## 9. Proceso de armado
+
+Estas fotografías muestran distintas etapas del montaje de la CNC Plotter: el ensamble de la estructura, la colocación de piezas y soportes, y la integración de los motores y conexiones electrónicas.
+
+<div class="gallery">
+  <figure>
+    <img src="{{ '/WhatsApp Image 2026-12-03 at 20.55.49 (1).jpeg' | relative_url }}" alt="Ensamble de la estructura de la CNC Plotter durante el armado">
+    <figcaption>Ensamble de la estructura y colocación de los soportes de los ejes.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/WhatsApp Image 2026-12-03 at 20.55.49.jpeg' | relative_url }}" alt="Ajuste de una pieza de soporte en la CNC Plotter">
+    <figcaption>Ajuste de una de las piezas del mecanismo durante el montaje.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/WhatsApp Image 2026-12-03 at 20.55.48.jpeg' | relative_url }}" alt="CNC Plotter ensamblada con sus ejes y motores paso a paso">
+    <figcaption>Vista de la estructura con los ejes y motores instalados.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/WhatsApp Image 2026-12-03 at 20.55.48 (1).jpeg' | relative_url }}" alt="CNC Plotter ensamblada con electrónica y cableado conectado">
+    <figcaption>Integración del sistema electrónico y cableado de los motores.</figcaption>
+  </figure>
+</div>
+
+## 10. Prueba de funcionamiento con G-code
+
+En el siguiente video se observa la máquina funcionando mientras ejecuta las instrucciones del código. Esta prueba permite ver cómo el sistema de control convierte los comandos enviados a la CNC en movimiento de sus ejes.
+
+<video controls playsinline preload="metadata" width="100%" class="project-video">
+  <source src="{{ '/proyectovideo.mp4' | relative_url }}" type="video/mp4">
+  Tu navegador no puede reproducir este video.
+</video>
+
 ## Avance actual
 
-Hasta este punto, la documentación reúne la arquitectura de la máquina, los componentes electrónicos y mecánicos considerados, y el flujo de trabajo previsto para controlarla mediante GRBL, OpenBuilds CONTROL y G-code. El proyecto todavía no está terminado, por lo que la calibración final, las pruebas de movimiento y los resultados de dibujo se documentarán cuando se realicen.
+La CNC ya cuenta con el montaje documentado y una prueba de funcionamiento en la que ejecuta instrucciones mediante G-code. Quedan por registrar, si se realizan, los ajustes de calibración, las pruebas de precisión y los resultados de dibujo sobre el área de trabajo.
