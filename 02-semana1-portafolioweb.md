@@ -8,7 +8,7 @@ nav_order: 2
 
 En esta sección documento cómo construí y personalicé el portafolio a partir de una plantilla de GitHub Pages. Incluyo los pasos que seguí para crear el repositorio, editar los archivos, publicar el sitio y adaptar su apariencia.
 
-**Nota:** las capturas de pantalla del proceso todavía están pendientes; los espacios están marcados para agregarlas cuando estén disponibles.
+**Nota:** Para seguir este procedimiento tomé como referencia la explicación del profesor Huber Giron. Puedes consultar su [tutorial completo para publicar en GitHub Pages](https://hubergiron.github.io/portafolio-just-the-docs/01-publicar-en-github-pages/). Las capturas incluidas también pertenecen a su material.
 
 ## 1. ¿Cómo lo hice?
 
@@ -24,11 +24,11 @@ Esta fue la opción que utilicé porque es la más fácil. Un **Fork** básicame
 
 **Paso 1.** Primero abrí el repositorio plantilla en GitHub.
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Repositorio original antes de hacer el Fork.</p>
-
 **Paso 2.** Después, en la parte superior derecha, hice clic en el botón **Fork**.
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Botón Fork en el repositorio original.</p>
+![Captura del botón Fork en el repositorio del profesor](../WhatsApp%20Image%202026-12-03%20at%2022.20.07.jpeg)
+
+*Figura 1. Botón Fork del repositorio original. Captura del tutorial del profesor.*
 
 **Paso 3.** GitHub me llevó a una pantalla donde tenía que configurar la copia del repositorio.
 
@@ -38,8 +38,6 @@ Ahí seleccioné:
 * **Repository name:** el nombre que quería ponerle a mi repositorio.
 
 Después hice clic en **Create fork**.
-
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Configuración y creación del Fork.</p>
 
 Y listo. Ahora ya tenía una copia completa del proyecto en mi propia cuenta de GitHub, sin tener que descargar y volver a subir todos los archivos manualmente.
 
@@ -53,11 +51,11 @@ Dentro de mi repositorio hice clic en:
 
 **Code → Codespaces → Create codespace on main**
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Creación de un Codespace.</p>
+![Captura de la opción para crear un Codespace](../WhatsApp%20Image%202026-12-03%20at%2022.20.08.jpeg)
+
+*Figura 2. Opción Create codespace on main. Captura del tutorial del profesor.*
 
 Después de unos minutos, GitHub abrió el proyecto en un editor parecido a VS Code.
-
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Proyecto abierto en Codespaces.</p>
 
 La primera vez puede tardar un poco mientras se carga todo, pero después ya puedes empezar a modificar los archivos directamente.
 
@@ -85,8 +83,6 @@ url: "https://valeriara7.github.io"
 baseurl: "/portafolio-valeramosa"
 ```
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Edición del archivo `_config.yml`.</p>
-
 Es importante que el nombre que pongas en `baseurl` sea exactamente igual al nombre de tu repositorio, porque si no coincide, algunas cosas de la página, como los links o los estilos, pueden dejar de funcionar correctamente.
 
 ---
@@ -97,13 +93,13 @@ Después de configurar todo, hice cambios en los archivos del proyecto para pers
 
 Por ejemplo, puedes cambiar el archivo `index.md`, que es uno de los archivos principales del proyecto.
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Edición de un archivo del proyecto.</p>
-
 Cuando terminé de hacer el cambio, fui a la sección de **Source Control**, que es el ícono de la rama que aparece en la barra lateral izquierda.
 
 Ahí aparecieron todos los archivos que había modificado.
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Source Control mostrando los cambios.</p>
+![Captura del panel Source Control en Codespaces](../WhatsApp%20Image%202026-12-03%20at%2022.20.08%20(1).jpeg)
+
+*Figura 3. Panel Source Control y archivo modificado en Codespaces. Captura del tutorial del profesor.*
 
 Después escribí un mensaje explicando qué cambio había hecho. Por ejemplo:
 
@@ -131,8 +127,6 @@ Para eso regresé a mi repositorio en GitHub y entré a:
 
 **Settings → Pages**
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Configuración de GitHub Pages.</p>
-
 En la sección de **Build and deployment**, configuré:
 
 * **Source:** Deploy from a branch
@@ -141,7 +135,9 @@ En la sección de **Build and deployment**, configuré:
 
 Después guardé los cambios.
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Selección de la rama y carpeta para publicar.</p>
+![Captura de la configuración de GitHub Pages](../WhatsApp%20Image%202026-12-03%20at%2022.20.08%20(2).jpeg)
+
+*Figura 4. Configuración de GitHub Pages en Settings → Pages. Captura del tutorial del profesor.*
 
 Una vez configurado, GitHub genera una dirección para poder entrar a la página.
 
@@ -161,11 +157,11 @@ Finalmente, para comprobar que todo había funcionado, regresé al repositorio y
 
 Ahí GitHub muestra el proceso que sigue para construir y publicar la página.
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Pestaña Actions.</p>
-
 Busqué el proceso relacionado con **pages build and deployment** y esperé a que apareciera en verde, lo que significa que terminó correctamente.
 
-<p class="pending-evidence"><strong>Captura pendiente:</strong> Proceso de publicación terminado correctamente.</p>
+![Captura de GitHub Actions con una publicación exitosa](../WhatsApp%20Image%202026-12-03%20at%2022.20.08%20(3).jpeg)
+
+*Figura 5. Ejecución exitosa de pages build and deployment. Captura del tutorial del profesor.*
 
 Después regresé a:
 
