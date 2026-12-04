@@ -83,6 +83,31 @@ El G-code es un conjunto de instrucciones que indica a la máquina cómo moverse
 
 En nuestro caso, el programa de prueba describía el cuadrado usando las coordenadas X y Z. La letra Z en ese código identifica el mecanismo que reutilizamos como segundo movimiento; no significa que hayamos terminado un eje Z independiente para levantar la herramienta. Esta diferencia entre el diseño inicial y la solución usada durante la prueba es importante para interpretar correctamente el código.
 
+### Programa de prueba: cuadrado de 20 × 20 mm
+
+Como el mecanismo previsto para el eje Y no respondió por un problema con sus drivers, utilizamos el mecanismo que originalmente se había planteado como eje Z para generar el segundo movimiento del dibujo. Por eso, la trayectoria se escribió en el plano **X-Z**:
+
+```gcode
+(Primer programa - cuadrado de 20x20 mm)
+(Plano de trabajo X-Z)
+(Origen: esquina inferior izquierda)
+(El mecanismo Z funciona como segundo eje de dibujo)
+
+G21                 (Trabajar en milímetros)
+G90                 (Coordenadas absolutas)
+
+G92 X0 Z0           (Establecer la posición actual como origen)
+
+G1 X20 Z0 F200      (Lado inferior: avanzar 20 mm en X)
+G1 X20 Z20          (Lado derecho: avanzar 20 mm en Z)
+G1 X0 Z20           (Lado superior: regresar en X)
+G1 X0 Z0            (Lado izquierdo: regresar al origen)
+
+M30                 (Fin del programa)
+```
+
+El programa supone que, antes de ejecutarlo, la máquina ya está colocada en la esquina inicial y el plumón está en contacto con la superficie. `G92` asigna las coordenadas X0 y Z0 a esa posición; después, los cuatro movimientos `G1` trazan los lados del cuadrado a una velocidad de avance de 200 mm/min. No se incluye una orden para levantar el plumón porque el mecanismo Z se estaba utilizando como segundo eje de dibujo, no como un elevador independiente.
+
 ## 5. Calibración
 
 Para que el cuadrado tenga las dimensiones indicadas en el código, los desplazamientos de los ejes deben corresponder con las distancias reales. En una CNC esto se ajusta mediante la calibración de **steps/mm**, que relaciona los pasos del motor con el desplazamiento lineal. El valor depende del motor, del microstepping del driver y del husillo utilizado.
