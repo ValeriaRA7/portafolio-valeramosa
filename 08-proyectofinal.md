@@ -85,6 +85,33 @@ En nuestro caso, el programa de prueba describía el cuadrado usando las coorden
 
 ### Programa de prueba: cuadrado de 20 × 20 mm
 
+Como el eje Y presentó problemas con sus drivers, se utilizó el mecanismo previsto originalmente como Z para realizar el segundo movimiento del plano. Por eso, el cuadrado se describe con coordenadas X-Z. El siguiente es el programa organizado para esa configuración:
+
+```gcode
+(Primer programa - cuadrado de 20x20 mm)
+(Plano de trabajo X-Z)
+(Origen: esquina inferior izquierda)
+(El mecanismo Z funciona como segundo eje de dibujo)
+
+G21                 (Trabajar en milímetros)
+G90                 (Coordenadas absolutas)
+
+G92 X0 Z0           (Establecer la posición actual como origen)
+
+G0 X0 Z0            (Posicionarse en el origen)
+
+G1 X20 Z0 F200      (Lado inferior: avanzar 20 mm en X)
+G1 X20 Z20          (Lado derecho: avanzar 20 mm en Z)
+G1 X0 Z20           (Lado superior: regresar en X)
+G1 X0 Z0            (Lado izquierdo: regresar en Z)
+
+M30                 (Fin del programa)
+```
+
+Este ejemplo supone que el plumón ya está colocado sobre la superficie y que la posición actual se establece como origen antes de iniciar. Como el mecanismo Z se reutilizó como segundo eje de dibujo, no se usa para levantar el plumón durante el trazado.
+
+### Programa de prueba: cuadrado de 20 × 20 mm
+
 Como el mecanismo previsto para el eje Y no respondió por un problema con sus drivers, utilizamos el mecanismo que originalmente se había planteado como eje Z para generar el segundo movimiento del dibujo. Por eso, la trayectoria se escribió en el plano **X-Z**:
 
 ```gcode
