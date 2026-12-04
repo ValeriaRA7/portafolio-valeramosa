@@ -10,19 +10,15 @@ nav_order: 8
 
 ## Introducción
 
-Para el proyecto final construimos una **CNC Plotter cartesiana de tres ejes (X, Y y Z)**. Una máquina CNC (*Computer Numerical Control*) convierte instrucciones digitales en movimientos físicos controlados. En este caso, la herramienta es un lápiz, por lo que la máquina puede seguir trayectorias y realizar dibujos sobre una superficie.
+Para el proyecto final construimos una **CNC Plotter cartesiana**. Una máquina CNC (*Computer Numerical Control*) convierte instrucciones digitales en movimientos físicos controlados. En nuestro caso, el objetivo solicitado era sencillo: que la máquina pudiera dibujar un **cuadrado**.
 
-El proyecto integra diseño mecánico, electrónica y software: primero se prepara un diseño, después se convierte en instrucciones G-code y finalmente se envía a la máquina para que ejecute los movimientos.
+El proyecto integró el diseño y armado de la estructura, los mecanismos de movimiento, la electrónica y el control mediante código. Aunque el diseño contemplaba tres ejes, por el tiempo disponible únicamente construimos los ejes **X y Y**. El eje Z quedó como una parte planeada, pero no alcanzamos a desarrollarlo.
 
 ## 1. ¿Cómo está organizada la máquina?
 
-La CNC tiene una estructura modular construida principalmente con **perfiles de aluminio 2020**, guías lineales y piezas auxiliares impresas en 3D. Sus tres ejes utilizan mecanismos de transmisión distintos:
+La CNC tiene una estructura construida principalmente con **perfiles de aluminio 2020**, guías lineales y piezas auxiliares impresas en 3D. Los dos ejes que sí construimos, **X y Y**, utilizan husillos para transformar el giro de los motores en desplazamiento lineal. Así, ambos carros pueden moverse de forma controlada sobre sus respectivos recorridos.
 
-- **Eje X – banda dentada:** utiliza un motor NEMA 17, una polea GT2 de 20 dientes y una banda GT2. Este sistema convierte el giro del motor en desplazamiento del carro.
-- **Eje Y – husillo Acme:** utiliza un husillo T8 de 8 mm y una tuerca Acme. Al girar, el husillo desplaza el eje de forma lineal.
-- **Eje Z – piñón y cremallera:** un engrane se desplaza sobre una cremallera para subir o bajar el soporte del lápiz. Estas piezas se fabricaron mediante impresión 3D.
-
-Las **guías lineales** mantienen los carros alineados y limitan su movimiento a una trayectoria recta. No generan el desplazamiento por sí mismas: esa función corresponde a la banda, el husillo o el sistema de piñón-cremallera, según el eje.
+El **eje Z** también estaba contemplado en el diseño para subir y bajar el soporte de la herramienta, pero no llegamos a construirlo por falta de tiempo. Por eso, el prototipo que terminamos cuenta con movimiento en X y Y; no presentamos el eje Z como una parte funcional.
 
 ## 2. Electrónica y control
 
@@ -40,13 +36,7 @@ El firmware utilizado es **GRBL 1.1**, que interpreta los comandos de movimiento
 
 ## 3. Del diseño digital al movimiento
 
-El flujo de trabajo general es:
-
-1. **Preparar el diseño:** crear o seleccionar una imagen, dibujo o trayectoria.
-2. **Generar las trayectorias:** utilizar una herramienta CAD/CAM o FabModules para convertir el diseño en recorridos que pueda seguir la máquina.
-3. **Exportar el G-code:** guardar las instrucciones en un archivo, por ejemplo con extensión `.nc`.
-4. **Abrirlo en OpenBuilds CONTROL:** conectar la CNC, cargar el archivo y revisar la vista previa.
-5. **Ejecutar:** establecer el origen de trabajo y correr el programa, observando el movimiento de los ejes.
+Para comprobar el funcionamiento nos enfocamos en el requisito del proyecto: **dibujar un cuadrado**. La máquina recibía las instrucciones de movimiento mediante G-code y, al ejecutarlas, los ejes X y Y recorrían los lados de la figura. No llegamos a utilizar FabModules ni a desarrollar un flujo de conversión de imágenes a trayectorias; esa etapa no formó parte de lo que alcanzamos a realizar.
 
 ### ¿Qué es el G-code?
 
@@ -60,19 +50,11 @@ El G-code es un conjunto de instrucciones que indica a la máquina cómo moverse
 
 Por ejemplo, un archivo puede indicar que la herramienta se coloque en una posición, trace una trayectoria y después se levante para terminar el dibujo.
 
-### Uso de FabModules
-
-FabModules permite convertir una imagen PNG, normalmente preparada en blanco y negro, en trayectorias y después en G-code. Para un dibujo sencillo, el proceso consiste en cargar la imagen, ajustar su tamaño, configurar los parámetros de generación de trayectorias y exportar el archivo `.nc`. Ese archivo se abre posteriormente en OpenBuilds CONTROL para revisarlo y ejecutarlo.
-
 ## 4. Calibración
 
-Para que la máquina recorra distancias reales que correspondan con las indicadas en el G-code, es necesario calibrar los **steps/mm** de cada eje. Este parámetro indica cuántos pasos del motor necesita GRBL para desplazar un eje un milímetro.
+Para que el cuadrado tenga las dimensiones indicadas en el código, los desplazamientos de los ejes deben corresponder con las distancias reales. En una CNC esto se ajusta mediante la calibración de **steps/mm**, que relaciona los pasos del motor con el desplazamiento lineal. El valor depende del motor, del microstepping del driver y del husillo utilizado.
 
-El cálculo depende del motor, el microstepping del driver y el mecanismo de transmisión. Por eso no se utiliza necesariamente el mismo valor en X, Y y Z. Después del cálculo inicial, se puede enviar un movimiento de prueba, medir cuánto se desplazó realmente el eje y corregir el valor:
-
-`steps/mm nuevo = steps/mm actual × (distancia indicada / distancia medida)`
-
-También deben ajustarse con cuidado las velocidades y aceleraciones. Si son demasiado altas, los motores pueden perder pasos o la estructura puede vibrar. Los valores definitivos deben obtenerse mediante pruebas en la máquina; por eso no se presentan aquí cifras como si ya fueran la calibración final.
+La calibración se comprueba realizando movimientos de prueba y midiendo el recorrido. No incluimos valores numéricos porque no contamos con un registro verificado de los ajustes finales.
 
 ## 5. Proceso de armado
 
@@ -99,7 +81,7 @@ Estas fotografías muestran distintas etapas del montaje: el ensamble de la estr
 
 ## 6. Prueba de funcionamiento
 
-En el siguiente video se observa la máquina en funcionamiento mientras ejecuta las instrucciones del código. Es la prueba práctica de que el sistema de control recibe el programa y lo transforma en movimiento coordinado de los ejes.
+En el siguiente video se observa la máquina ejecutando el código de prueba. La demostración corresponde al funcionamiento que alcanzamos: movimiento de los ejes X y Y para realizar la figura solicitada, un cuadrado.
 
 <video controls playsinline preload="metadata" width="100%" class="project-video">
   <source src="{{ '/proyectovideo.mp4' | relative_url }}" type="video/mp4">
@@ -108,7 +90,7 @@ En el siguiente video se observa la máquina en funcionamiento mientras ejecuta 
 
 ## Lo que integra este proyecto
 
-Este trabajo reúne varias áreas de la mecatrónica: diseño y ensamble mecánico, transmisión de movimiento, motores a pasos, electrónica de control, firmware y programación mediante G-code. Lo más importante fue entender cómo se conectan esas partes: un diseño digital se convierte en instrucciones y, finalmente, en el movimiento real de una máquina.
+Este trabajo reunió varias áreas de la mecatrónica: diseño y ensamble mecánico, transmisión de movimiento mediante husillos, motores a pasos, electrónica de control y programación mediante G-code. El resultado fue un prototipo capaz de mover sus ejes X y Y para dibujar un cuadrado. El eje Z quedó como una mejora planeada que no pudimos completar por el tiempo disponible.
 
 ## Recursos de referencia
 
@@ -120,4 +102,3 @@ Este trabajo reúne varias áreas de la mecatrónica: diseño y ensamble mecáni
 - [Software: GRBL y OpenBuilds](https://hubergiron.github.io/cnc/software/)
 - [Calibración](https://hubergiron.github.io/cnc/calibracion/)
 - [Primer archivo G-code](https://hubergiron.github.io/cnc/primer-gcode/)
-- [Flujo de trabajo con FabModules](https://hubergiron.github.io/cnc/flujo-fabmodules/)
