@@ -10,9 +10,9 @@ nav_order: 8
 
 ## Introducción
 
-Para el proyecto final diseñamos y construimos una **CNC Plotter cartesiana de dos ejes (X y Y)**. Una máquina CNC (*Computer Numerical Control*) convierte instrucciones digitales en movimientos físicos controlados. El objetivo del proyecto era que la máquina pudiera dibujar una figura sencilla: un **cuadrado**.
+Para el proyecto final diseñamos y construimos una **CNC Plotter cartesiana de dos movimientos**. Una máquina CNC (*Computer Numerical Control*) convierte instrucciones digitales en movimientos físicos controlados. El objetivo del proyecto era que la máquina pudiera dibujar una figura sencilla: un **cuadrado**. En el diseño, los movimientos estaban planteados como X y Y; sin embargo, durante las pruebas el eje Y no respondió por un problema con sus drivers. Para completar la demostración reutilizamos el mecanismo que originalmente se había planteado como eje Z como segundo movimiento del plano.
 
-La propuesta contemplaba una herramienta tipo plumón y dos ejes de movimiento, ambos accionados mediante husillos. Durante el desarrollo también se consideró incorporar un eje Z para subir y bajar la herramienta, pero por el tiempo disponible no llegamos a construirlo. Por eso, el prototipo final cuenta únicamente con los ejes X y Y.
+La propuesta contemplaba una herramienta tipo plumón y dos ejes de movimiento, ambos accionados mediante husillos. También se había considerado un eje Z para subir y bajar la herramienta, pero no se construyó un sistema independiente para esa función. En la prueba final, el mecanismo previsto inicialmente como Z se aprovechó como segundo eje de dibujo debido a la falla del driver del eje Y.
 
 ## 1. ¿Cómo está organizada la máquina?
 
@@ -20,11 +20,11 @@ La propuesta mecánica utiliza una estructura de perfiles de aluminio 2020 y pie
 
 Cada eje también contempla una guía lineal para mantener el carro alineado. En la propuesta se especifican varillas cromadas de 8 mm, soportes SK8, chumaceras KP08 y rodamientos lineales. La lista de piezas distingue entre componentes comerciales y piezas que se diseñarían para impresión 3D, como soportes y partes de la estructura.
 
-El **eje Z** aparece en el boceto general como una idea inicial para subir y bajar la herramienta, pero no forma parte de la CNC que terminamos construyendo. El prototipo final tiene únicamente movimiento en X y Y.
+El **eje Z** aparece en el boceto general como una idea inicial para subir y bajar la herramienta. No se construyó como un tercer eje independiente: su mecanismo se reutilizó para proporcionar el segundo movimiento del dibujo cuando el eje Y presentó problemas con los drivers.
 
 ## 2. Diseño mecánico: planos y modelo CAD
 
-Antes del armado realizamos una propuesta mecánica para definir cómo se moverían los ejes y cómo se sostendría la herramienta. Las siguientes imágenes reúnen los diagramas de los mecanismos y el modelo CAD del ensamble. **Son referencias del diseño propuesto**: el boceto general muestra una posible configuración con eje Z, pero ese eje no se construyó; la máquina final se quedó con los movimientos X y Y.
+Antes del armado realizamos una propuesta mecánica para definir cómo se moverían los ejes y cómo se sostendría la herramienta. Las siguientes imágenes reúnen los diagramas de los mecanismos y el modelo CAD del ensamble. **Son referencias del diseño propuesto**. El boceto general muestra la configuración inicial; durante la prueba final, el mecanismo previsto como Z se reutilizó como segundo movimiento del plano por el problema que presentó el driver del eje Y.
 
 <div class="gallery cnc-design-gallery">
   <figure>
@@ -69,7 +69,7 @@ El firmware utilizado es **GRBL 1.1**, que interpreta los comandos de movimiento
 
 ## 4. Del diseño digital al movimiento
 
-Para comprobar el funcionamiento nos enfocamos en el requisito del proyecto: **dibujar un cuadrado**. La máquina recibía las instrucciones de movimiento mediante G-code y, al ejecutarlas, los ejes X y Y recorrían los lados de la figura. No llegamos a utilizar FabModules ni a desarrollar un flujo de conversión de imágenes a trayectorias; esa etapa no formó parte de lo que alcanzamos a realizar. La herramienta considerada en la propuesta era un plumón sujeto a un portalápiz.
+Para comprobar el funcionamiento nos enfocamos en el requisito del proyecto: **dibujar un cuadrado de 20 × 20 mm**. El eje Y presentó una falla relacionada con sus drivers, así que para realizar la prueba usamos el mecanismo que originalmente se había planteado como eje Z como segundo movimiento del plano. Por eso, el programa de prueba enviaba movimientos en X y Z, aunque mecánicamente ese segundo movimiento cumplía la función que habría tenido Y. No llegamos a utilizar FabModules ni a desarrollar un flujo de conversión de imágenes a trayectorias; esa etapa no formó parte de lo que alcanzamos a realizar. La herramienta considerada en la propuesta era un plumón sujeto a un portalápiz.
 
 ### ¿Qué es el G-code?
 
@@ -81,7 +81,7 @@ El G-code es un conjunto de instrucciones que indica a la máquina cómo moverse
 - `G1`: realizar un movimiento lineal con avance controlado.
 - `M30`: indicar el final del programa.
 
-Por ejemplo, un archivo puede indicar que la herramienta se coloque en una posición, trace una trayectoria y después se levante para terminar el dibujo.
+En nuestro caso, el programa de prueba describía el cuadrado usando las coordenadas X y Z. La letra Z en ese código identifica el mecanismo que reutilizamos como segundo movimiento; no significa que hayamos terminado un eje Z independiente para levantar la herramienta. Esta diferencia entre el diseño inicial y la solución usada durante la prueba es importante para interpretar correctamente el código.
 
 ## 5. Calibración
 
@@ -114,7 +114,7 @@ Estas fotografías muestran distintas etapas del montaje: el ensamble de la estr
 
 ## 7. Prueba de funcionamiento
 
-En el siguiente video se observa la máquina ejecutando el código de prueba. La demostración corresponde al funcionamiento que alcanzamos: movimiento de los ejes X y Y para realizar la figura solicitada, un cuadrado.
+En el siguiente video se observa la máquina ejecutando el código de prueba. La demostración corresponde al funcionamiento que alcanzamos: dos movimientos coordinados para realizar la figura solicitada, un cuadrado. Por la falla del driver de Y, el segundo movimiento se hizo con el mecanismo originalmente planteado como Z y se controló mediante la coordenada Z del G-code.
 
 <video controls playsinline preload="metadata" width="100%" class="project-video">
   <source src="{{ '/proyectovideo.mp4' | relative_url }}" type="video/mp4">
@@ -123,7 +123,7 @@ En el siguiente video se observa la máquina ejecutando el código de prueba. La
 
 ## Lo que integra este proyecto
 
-Este trabajo reunió varias áreas de la mecatrónica: diseño mecánico, ensamble de la estructura, transmisión de movimiento mediante husillos, motores a pasos, electrónica de control y programación mediante G-code. El resultado fue un prototipo de dos ejes pensado para trazar un cuadrado con un plumón. El eje Z quedó como una idea de ampliación que no pudimos completar por el tiempo disponible.
+Este trabajo reunió varias áreas de la mecatrónica: diseño mecánico, ensamble de la estructura, transmisión de movimiento mediante husillos, motores a pasos, electrónica de control y programación mediante G-code. El resultado fue un prototipo de dos movimientos pensado para trazar un cuadrado con un plumón. El diseño contemplaba los ejes X y Y, pero debido a un problema con los drivers de Y, durante la prueba reutilizamos el mecanismo previsto como Z y lo controlamos como segundo movimiento mediante la coordenada Z del G-code.
 
 ## Recursos de referencia
 
