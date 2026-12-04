@@ -47,9 +47,17 @@ footer.site-footer{display:none!important}
 .site-header .site-title{
   display:flex;
   align-items:center;
+  justify-content:flex-start;
   gap:.65rem;
   min-height:64px;
+  width:auto;
+  max-width:none;
+  min-width:0;
+  white-space:normal;
   overflow:visible;
+  text-overflow:clip;
+  line-height:1.25;
+  flex:1 1 auto;
 }
 .site-header .site-logo{
   display:block;
@@ -71,3 +79,13 @@ footer.site-footer{display:none!important}
     max-height:48px;
   }
 }
+
+/* Evitar que el nombre del sitio se recorte junto al logotipo */
+.site-header .site-title,
+.side-bar .site-title{
+  overflow:visible!important;
+  text-overflow:clip!important;
+  white-space:normal!important;
+  max-width:none!important;
+}
+.site-header .site-title img{flex:0 0 auto}
