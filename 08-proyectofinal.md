@@ -10,15 +10,17 @@ nav_order: 8
 
 ## Introducción
 
-Para el proyecto final construimos una **CNC Plotter cartesiana**. Una máquina CNC (*Computer Numerical Control*) convierte instrucciones digitales en movimientos físicos controlados. En nuestro caso, el objetivo solicitado era sencillo: que la máquina pudiera dibujar un **cuadrado**.
+Para el proyecto final diseñamos y construimos una **CNC Plotter cartesiana de dos ejes (X y Y)**. Una máquina CNC (*Computer Numerical Control*) convierte instrucciones digitales en movimientos físicos controlados. El objetivo del proyecto era que la máquina pudiera dibujar una figura sencilla: un **cuadrado**.
 
-El proyecto integró el diseño y armado de la estructura, los mecanismos de movimiento, la electrónica y el control mediante código. Aunque el diseño contemplaba tres ejes, por el tiempo disponible únicamente construimos los ejes **X y Y**. El eje Z quedó como una parte planeada, pero no alcanzamos a desarrollarlo.
+La propuesta contemplaba una herramienta tipo plumón y dos ejes de movimiento, ambos accionados mediante husillos. Durante el desarrollo también se consideró incorporar un eje Z para subir y bajar la herramienta, pero por el tiempo disponible no llegamos a construirlo. Por eso, el prototipo final cuenta únicamente con los ejes X y Y.
 
 ## 1. ¿Cómo está organizada la máquina?
 
-La CNC tiene una estructura construida principalmente con **perfiles de aluminio 2020**, guías lineales y piezas auxiliares impresas en 3D. Los dos ejes que sí construimos, **X y Y**, utilizan husillos para transformar el giro de los motores en desplazamiento lineal. Así, ambos carros pueden moverse de forma controlada sobre sus respectivos recorridos.
+La propuesta mecánica utiliza una estructura de perfiles de aluminio 2020 y piezas diseñadas para unir los perfiles y sostener los mecanismos. En ambos ejes, **X y Y**, el movimiento lineal se obtiene mediante un husillo Acme (identificado en la lista de componentes como husillo 4A), accionado por un motor a pasos NEMA 17 y conectado mediante un acoplamiento flexible de 5 × 8 mm.
 
-El **eje Z** también estaba contemplado en el diseño para subir y bajar el soporte de la herramienta, pero no llegamos a construirlo por falta de tiempo. Por eso, el prototipo que terminamos cuenta con movimiento en X y Y; no presentamos el eje Z como una parte funcional.
+Cada eje también contempla una guía lineal para mantener el carro alineado. En la propuesta se especifican varillas cromadas de 8 mm, soportes SK8, chumaceras KP08 y rodamientos lineales. La lista de piezas distingue entre componentes comerciales y piezas que se diseñarían para impresión 3D, como soportes y partes de la estructura.
+
+El **eje Z** aparece en el boceto general como una idea inicial para subir y bajar la herramienta, pero no forma parte de la CNC que terminamos construyendo. El prototipo final tiene únicamente movimiento en X y Y.
 
 ## 2. Electrónica y control
 
@@ -36,7 +38,7 @@ El firmware utilizado es **GRBL 1.1**, que interpreta los comandos de movimiento
 
 ## 3. Del diseño digital al movimiento
 
-Para comprobar el funcionamiento nos enfocamos en el requisito del proyecto: **dibujar un cuadrado**. La máquina recibía las instrucciones de movimiento mediante G-code y, al ejecutarlas, los ejes X y Y recorrían los lados de la figura. No llegamos a utilizar FabModules ni a desarrollar un flujo de conversión de imágenes a trayectorias; esa etapa no formó parte de lo que alcanzamos a realizar.
+Para comprobar el funcionamiento nos enfocamos en el requisito del proyecto: **dibujar un cuadrado**. La máquina recibía las instrucciones de movimiento mediante G-code y, al ejecutarlas, los ejes X y Y recorrían los lados de la figura. No llegamos a utilizar FabModules ni a desarrollar un flujo de conversión de imágenes a trayectorias; esa etapa no formó parte de lo que alcanzamos a realizar. La herramienta considerada en la propuesta era un plumón sujeto a un portalápiz.
 
 ### ¿Qué es el G-code?
 
@@ -90,7 +92,7 @@ En el siguiente video se observa la máquina ejecutando el código de prueba. La
 
 ## Lo que integra este proyecto
 
-Este trabajo reunió varias áreas de la mecatrónica: diseño y ensamble mecánico, transmisión de movimiento mediante husillos, motores a pasos, electrónica de control y programación mediante G-code. El resultado fue un prototipo capaz de mover sus ejes X y Y para dibujar un cuadrado. El eje Z quedó como una mejora planeada que no pudimos completar por el tiempo disponible.
+Este trabajo reunió varias áreas de la mecatrónica: diseño mecánico, ensamble de la estructura, transmisión de movimiento mediante husillos, motores a pasos, electrónica de control y programación mediante G-code. El resultado fue un prototipo de dos ejes pensado para trazar un cuadrado con un plumón. El eje Z quedó como una idea de ampliación que no pudimos completar por el tiempo disponible.
 
 ## Recursos de referencia
 
