@@ -22,7 +22,38 @@ Cada eje también contempla una guía lineal para mantener el carro alineado. En
 
 El **eje Z** aparece en el boceto general como una idea inicial para subir y bajar la herramienta, pero no forma parte de la CNC que terminamos construyendo. El prototipo final tiene únicamente movimiento en X y Y.
 
-## 2. Electrónica y control
+## 2. Diseño mecánico: planos y modelo CAD
+
+Antes del armado realizamos una propuesta mecánica para definir cómo se moverían los ejes y cómo se sostendría la herramienta. Las siguientes imágenes reúnen los diagramas de los mecanismos y el modelo CAD del ensamble. **Son referencias del diseño propuesto**: el boceto general muestra una posible configuración con eje Z, pero ese eje no se construyó; la máquina final se quedó con los movimientos X y Y.
+
+<div class="gallery cnc-design-gallery">
+  <figure>
+    <img src="{{ '/WhatsApp%20Image%202026-12-03%20at%2021.28.31.jpeg' | relative_url }}" alt="Boceto general de la CNC Plotter con los ejes X, Y y la propuesta inicial de eje Z">
+    <figcaption><strong>Boceto general.</strong> Distribución propuesta de los ejes y de los mecanismos. El eje Z aparece como una idea inicial y no se incluyó en el prototipo final.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/WhatsApp%20Image%202026-12-03%20at%2021.28.31%20(1).jpeg' | relative_url }}" alt="Diagrama del mecanismo de husillo, guía lineal y motor del eje X">
+    <figcaption><strong>Mecanismo del eje X.</strong> Carro, guía lineal, husillo, acoplamiento flexible y motor a pasos.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/WhatsApp%20Image%202026-12-03%20at%2021.28.32.jpeg' | relative_url }}" alt="Diagrama del mecanismo de husillo, guía lineal y mesa del eje Y">
+    <figcaption><strong>Mecanismo del eje Y.</strong> La mesa se desplaza sobre una guía lineal mediante un husillo accionado por un motor a pasos.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/WhatsApp%20Image%202026-12-03%20at%2021.28.32%20(1).jpeg' | relative_url }}" alt="Modelo de la estructura de perfiles de aluminio y soportes de la CNC">
+    <figcaption><strong>Estructura propuesta.</strong> Distribución de los perfiles, soportes y base para los componentes.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/WhatsApp%20Image%202026-12-03%20at%2021.28.32%20(2).jpeg' | relative_url }}" alt="Diseño del portalápiz para sujetar el plumón">
+    <figcaption><strong>Portalápiz.</strong> Pieza diseñada para sujetar el plumón y mantenerlo en posición durante el trazado.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/WhatsApp%20Image%202026-12-03%20at%2021.28.32%20(3).jpeg' | relative_url }}" alt="Modelo CAD de la CNC Plotter en vista frontal y trasera">
+    <figcaption><strong>Ensamble CAD.</strong> Vistas frontal y trasera del modelo digital de la máquina.</figcaption>
+  </figure>
+</div>
+
+## 3. Electrónica y control
 
 El sistema electrónico recibe las instrucciones y las convierte en señales para mover los motores. Sus componentes principales son:
 
